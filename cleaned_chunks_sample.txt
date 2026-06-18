@@ -1,0 +1,40 @@
+=== Chunk 1 (Page 1) ===
+Size: 148 chars
+DEPARTMENT OF CSE (DATA SCIENCE, CYBER SECURITY, INTERNET OF THINGS) APPROVED BY AICTE, ACCREDITED BY NBA & NAAC – 'A' GRADE ISO 9001:2015 CERTIFIED
+
+=== Chunk 2 (Page 2) ===
+Size: 210 chars
+(Affiliated to JNTUH, Hyderabad, Approved by AICTE - Accredited by NBA & NAAC – ‘A’ Grade - ISO 9001:2015 Certified) Maisammaguda, Dhulapally (Post Via. Hakimpet), Secunderabad – 500100, Telangana State, INDIA.
+
+=== Chunk 3 (Page 3) ===
+Size: 366 chars
+2. An overview of simple statistical models and the basics of machine 4. Skills in the use of tools such as python, IDE variability of estimates, hypothesis testing using confidence intervals, using p - Supervised Learning: First step, learning curves, training -validation a nd test. clustering, similarity and distances, quality measures of clustering, case study.
+
+=== Chunk 4 (Page 4) ===
+Size: 397 chars
+1. Introduction to Data Sc ience a Python approach to concepts, Techniques and 2. Data Analysis with Python A Modern Approach, David Taieb, Packt Publishing, 3. Python Data Analysis, Second Ed., Armando Fandango, Packt Publishing, ISBN: 1. Describe what Data Science is and the skill sets needed to be a data scientist 2. Explain the significance of exploratory data analysis (EDA) in data science
+
+=== Chunk 5 (Page 6) ===
+Size: 742 chars
+You have, no d oubt, already experienced data science in several forms. When you are looking for information on the web by using a search engine or asking your mobile phone for directions, you are interacting with data science products. Data science has been behind resolving some of our most common Most of the scientific methods that power data science are not new and they have been out there, waiting for applications to be developed, for a long time. Statistics is an old science that stands on ...
+
+=== Chunk 6 (Page 6) ===
+Size: 833 chars
+. Machine learning is younger, but it has already moved beyond its infancy and can be considered a well- established discipline. Computer science changed our lives several decades ago and continues to do so; but it So, why is data science seen as a novel trend within business reviews, in The novelty of data science is not rooted in the latest scientific knowledge, but in a disruptive change in our society that has been caused by the evolution of technology: datification. Datification is the proc...
+
+=== Chunk 7 (Page 6) ===
+Size: 490 chars
+. Even our thoughts are datified when we publish them on our favorite social network; and in a not so distant future, your gaze could be datified by wearable vision registering devices. At the business level, companies are datifying semi-structured data that were previously discarded: web activity logs, computer network activity, machinery signals, etc. Nonstructured data, such as written reports, e-mails, or voice recordings, are now being stored not only for archive purposes but also
+
+=== Chunk 8 (Page 7) ===
+Size: 899 chars
+However, datification is not the only ingredient of the data science revolution. The other ingredient is the democratization of data analysis. Large companies such as Google, Yahoo, IBM, or SAS were the only players in this field when data science had no name. At the beginning of the century, the huge computational resources of those companies allowed them to take advantage of datification by using analytical techniques to develop innovative products and even to take decisions about their own bu...
+
+=== Chunk 9 (Page 7) ===
+Size: 842 chars
+. Analytical knowledge is free and most of the crucial algorithms that are needed to create a solution can be found, because open-source development is the norm in this field. As a result, the possibility of using rich data to take evidence - based decisions is open to virtually any person or company. Data science is commonly defined as a methodology by which actionable insights can be inferred from data. This is a subtle but important difference with respect to previous approaches to data analy...
+
+=== Chunk 10 (Page 7) ===
+Size: 852 chars
+. In the absence of data, beliefs are uninformed and decisions, in the best of cases, are based on best practices or intuition. The representation of complex environments by rich data opens up the possibility of applying all the scientific knowledge we have regarding how to infer knowledge from data. In general, data science allows us to adopt four different strategies to explore 1. Probing reality. Data can be gathered by passive or by active methods. In the latter case, data represents the res...
+

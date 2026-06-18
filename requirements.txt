@@ -1,0 +1,23 @@
+# Core
+numpy
+pandas
+
+# PDF handling
+pypdf
+
+# Text splitting
+langchain
+langchain-community
+
+# Embeddings (offline)
+sentence-transformers
+
+# Vector database (offline)
+faiss-cpu
+
+# UI
+streamlit
+
+# Evaluation
+scikit-learn
+rouge-score
